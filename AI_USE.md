@@ -135,6 +135,7 @@ Requirements:
   - Units Purchased
   - Warning message (if applicable)
 - If the user changes the amount, clear the previous calculation and require a new calculation.
+- Add the minimum top-up amount
 - Do not add any new business rules or features beyond the confirmation step.
 
 ### Change Made

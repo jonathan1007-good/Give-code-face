@@ -60,4 +60,4 @@ Besides what I asked the AI to generate, it also introduced additional design el
 
 ### Who could actually use this app, and what would you need to change before giving it to them?
 
-Prepaid electricity customers could use this app to estimate how many electricity units they will receive from a top-up amount. Before releasing it to real users, I would improve the design, add clearer error messages, and verify that all calculations are accurate. I would also connect the app to real prepaid electricity rates and customer meter information to make the results more accurate.
+Prepaid electricity customers could use this app to estimate how many electricity units they will receive from a top-up amount. Before releasing it to real users, I would improve the design, add clearer error messages, and verify that all calculations are accurate. I would also connect the app to real prepaid electricity rates, mobile money or bank wallets of the users and customer meter information to make the results more accurate.
